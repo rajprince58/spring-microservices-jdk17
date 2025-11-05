@@ -1,0 +1,15 @@
+# Maven / Java
+target/
+**/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Docker
+docker-compose.override.yml
